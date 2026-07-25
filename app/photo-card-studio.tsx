@@ -7,23 +7,23 @@ const CARD_WIDTH = 1080;
 const CARD_HEIGHT = 1620;
 const CARD_BORDER = 68;
 const COOLDOWN_MS = 60_000;
-const EVENT_DATE = "23 JULIO";
-const EVENT_LOCATION = "CCB 2026";
-const EVENT_BRAND = "TECH DAY";
+const EVENT_DATE = "25 JULIO";
+const EVENT_LOCATION = "SANTIAGO";
+const EVENT_BRAND = "DEVIN";
 const EVENT_NAME = `${EVENT_BRAND} ${EVENT_LOCATION}`;
-const DEFAULT_EVENT_UNLOCK_AT = "2026-07-23T00:00:00-05:00";
+const DEFAULT_EVENT_UNLOCK_AT = "2026-07-25T00:00:00-04:00";
 const EVENT_UNLOCK_AT = process.env.NEXT_PUBLIC_EVENT_UNLOCK_AT ?? DEFAULT_EVENT_UNLOCK_AT;
-const DEV_UNLOCK_COOKIE = "ccb_dev_unlock";
-const CCB_INK = "#0A0A0A";
-const CCB_CRIMSON = "#FF1A52";
-const CCB_LIGHT = "#FFFFFF";
-const CCB_RED = "#DD0034";
-const CCB_ROSE = "#FF6B8A";
-const BRAND_PRIMARY = CCB_RED;
-const BRAND_SECONDARY = CCB_CRIMSON;
-const BRAND_ACCENT = CCB_LIGHT;
-const BRAND_SUCCESS = CCB_ROSE;
-const INK = CCB_INK;
+const DEV_UNLOCK_COOKIE = "santiago_dev_unlock";
+const DEVIN_INK = "#0F131C";
+const DEVIN_CORAL = "#FA5050";
+const DEVIN_LAVENDER = "#EAF0F9";
+const DEVIN_PERIWINKLE = "#9EAEE9";
+const DEVIN_MINT = "#A2D1CE";
+const BRAND_PRIMARY = DEVIN_PERIWINKLE;
+const BRAND_SECONDARY = DEVIN_CORAL;
+const BRAND_ACCENT = DEVIN_LAVENDER;
+const BRAND_SUCCESS = DEVIN_MINT;
+const INK = DEVIN_INK;
 const COMIC_WHITE = "#f8f8f2";
 const COMIC_GRAY = "#8f8f86";
 const PIXEL_FONT: Record<string, string[]> = {
@@ -713,7 +713,7 @@ export default function PhotoCardStudio() {
 
     const link = document.createElement("a");
     link.href = capturedImage;
-    link.download = "ccb-tech-day-2026-16bit-card.png";
+    link.download = "devin-santiago-meetup-16bit-card.png";
     link.click();
   };
 
@@ -771,17 +771,17 @@ export default function PhotoCardStudio() {
 
   if (gateLocked) {
     return (
-      <main className="flex min-h-dvh flex-col bg-[#0A0A0A] text-white">
+      <main className="flex min-h-dvh flex-col bg-[#0F131C] text-white">
         <section className="mx-auto flex w-full max-w-3xl flex-1 flex-col items-center justify-center gap-8 px-5 py-10 text-center">
-          <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#DD0034]/50 bg-[#DD0034]/10 px-4 py-2 font-mono text-xs font-bold uppercase tracking-[0.24em] text-[#DD0034]">
+          <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#9EAEE9]/50 bg-[#9EAEE9]/10 px-4 py-2 font-mono text-xs font-bold uppercase tracking-[0.24em] text-[#9EAEE9]">
             {EVENT_NAME} · {EVENT_DATE}
           </div>
           <div className="space-y-4">
-            <h1 className="text-5xl font-black leading-[0.92] tracking-[-0.06em] text-[#FFFFFF] sm:text-7xl">
-              Disponible el 23 de Julio
+            <h1 className="text-5xl font-black leading-[0.92] tracking-[-0.06em] text-[#EAF0F9] sm:text-7xl">
+              Disponible el 25 de Julio
             </h1>
             <p className="mx-auto max-w-xl text-base leading-7 text-zinc-300 sm:text-lg">
-              La cámara y generación de cards se habilitarán automáticamente para CCB Tech Day 2026.
+              La cámara y generación de cards se habilitarán automáticamente para Devin Santiago Meetup.
             </p>
           </div>
 
@@ -793,7 +793,7 @@ export default function PhotoCardStudio() {
               ["Seg", countdown.seconds],
             ].map(([label, value]) => (
               <div key={label} className="rounded-2xl border border-white/10 bg-white/[0.04] px-3 py-4">
-                <div className="text-3xl font-black text-[#DD0034] sm:text-5xl">{value}</div>
+                <div className="text-3xl font-black text-[#9EAEE9] sm:text-5xl">{value}</div>
                 <div className="mt-2 text-[10px] font-black uppercase tracking-[0.18em] text-zinc-500">{label}</div>
               </div>
             ))}
@@ -805,16 +805,16 @@ export default function PhotoCardStudio() {
             href="https://erasmoh.dev"
             target="_blank"
             rel="noreferrer"
-            className="font-black text-[#DD0034] underline decoration-[#DD0034]/40 underline-offset-4 transition hover:text-[#FF6B8A]"
+            className="font-black text-[#9EAEE9] underline decoration-[#9EAEE9]/40 underline-offset-4 transition hover:text-[#A2D1CE]"
           >
             @ErasmoHernandez
           </a>
-          , con amor para CCB Tech Day 2026 ·{" "}
+          , con amor para Devin Santiago Meetup ·{" "}
           <a
             href="https://erasmoh.dev"
             target="_blank"
             rel="noreferrer"
-            className="font-black text-white underline decoration-white/30 underline-offset-4 transition hover:text-[#FFFFFF]"
+            className="font-black text-white underline decoration-white/30 underline-offset-4 transition hover:text-[#EAF0F9]"
           >
             erasmoh.dev
           </a>
@@ -824,18 +824,18 @@ export default function PhotoCardStudio() {
   }
 
   return (
-    <main className="flex min-h-dvh flex-col bg-[#0A0A0A] text-white">
+    <main className="flex min-h-dvh flex-col bg-[#0F131C] text-white">
       <section className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-8 px-5 py-6 sm:px-8 lg:grid lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:py-10">
         <div className="flex flex-col gap-5">
-          <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#DD0034]/50 bg-[#DD0034]/10 px-4 py-2 text-sm font-bold uppercase tracking-[0.24em] text-[#DD0034]">
+          <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#9EAEE9]/50 bg-[#9EAEE9]/10 px-4 py-2 text-sm font-bold uppercase tracking-[0.24em] text-[#9EAEE9]">
             {EVENT_NAME} · {EVENT_DATE}
           </div>
           <div className="space-y-4">
-            <h1 className="max-w-xl text-5xl font-black leading-[0.92] tracking-[-0.06em] text-[#FFFFFF] sm:text-7xl">
-              CCB Tech Day 2026
+            <h1 className="max-w-xl text-5xl font-black leading-[0.92] tracking-[-0.06em] text-[#EAF0F9] sm:text-7xl">
+              Devin Santiago Meetup
             </h1>
             <p className="max-w-lg text-base leading-7 text-zinc-300 sm:text-lg">
-              Usa la cámara frontal, captura tu foto y genera automáticamente un retrato 16-bit pixel con IA para tu card de CCB Tech Day 2026.
+              Usa la cámara frontal, captura tu foto y genera automáticamente un retrato 16-bit pixel con IA para tu card de Devin Santiago Meetup.
             </p>
           </div>
 
@@ -845,7 +845,7 @@ export default function PhotoCardStudio() {
                 ? "border-red-400/40 bg-red-500/10 text-red-100"
                 : status.tone === "success"
                   ? "border-emerald-400/40 bg-emerald-500/10 text-emerald-100"
-                  : "border-[#DD0034]/30 bg-[#DD0034]/10 text-blue-100"
+                  : "border-[#9EAEE9]/30 bg-[#9EAEE9]/10 text-blue-100"
             }`}
           >
             {status.text}
@@ -856,7 +856,7 @@ export default function PhotoCardStudio() {
               <button
                 type="button"
                 onClick={startCamera}
-                className="rounded-xl bg-[#DD0034] px-4 py-3 text-sm font-black uppercase tracking-[0.14em] text-[#0A0A0A] transition hover:scale-[1.01] hover:bg-[#FF6B8A]"
+                className="rounded-xl bg-[#9EAEE9] px-4 py-3 text-sm font-black uppercase tracking-[0.14em] text-[#0F131C] transition hover:scale-[1.01] hover:bg-[#A2D1CE]"
               >
                 {cameraReady ? "Reactivar cámara" : "Activar cámara"}
               </button>
@@ -864,7 +864,7 @@ export default function PhotoCardStudio() {
                 type="button"
                 onClick={captureCard}
                 disabled={!cameraReady || !canGenerate}
-                className="rounded-xl border-2 border-[#FF1A52] px-4 py-3 text-sm font-black uppercase tracking-[0.14em] text-[#FF1A52] transition hover:scale-[1.01] hover:bg-[#FF1A52] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:scale-100 disabled:hover:bg-transparent disabled:hover:text-[#FF1A52]"
+                className="rounded-xl border-2 border-[#FA5050] px-4 py-3 text-sm font-black uppercase tracking-[0.14em] text-[#FA5050] transition hover:scale-[1.01] hover:bg-[#FA5050] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:scale-100 disabled:hover:bg-transparent disabled:hover:text-[#FA5050]"
               >
                 {isGenerating
                   ? "Generando..."
@@ -880,7 +880,7 @@ export default function PhotoCardStudio() {
                 type="button"
                 onClick={downloadCard}
                 disabled={!capturedImage}
-                className="rounded-lg border border-[#FF6B8A] px-3 py-2.5 text-xs font-black uppercase tracking-[0.12em] text-[#FF6B8A] transition hover:bg-[#FF6B8A] hover:text-[#0A0A0A] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent disabled:hover:text-[#FF6B8A]"
+                className="rounded-lg border border-[#A2D1CE] px-3 py-2.5 text-xs font-black uppercase tracking-[0.12em] text-[#A2D1CE] transition hover:bg-[#A2D1CE] hover:text-[#0F131C] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent disabled:hover:text-[#A2D1CE]"
               >
                 Descargar
               </button>
@@ -903,10 +903,10 @@ export default function PhotoCardStudio() {
 
         <div className="mx-auto w-full max-w-[430px] lg:max-w-[460px]">
           <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-3 shadow-2xl">
-            <div className="relative aspect-[2/3] overflow-hidden rounded-[1.55rem] border-[10px] border-[#DD0034] bg-[#0A0A0A] font-mono">
+            <div className="relative aspect-[2/3] overflow-hidden rounded-[1.55rem] border-[10px] border-[#9EAEE9] bg-[#0F131C] font-mono">
               <video
                 ref={videoRef}
-                className="absolute inset-0 h-full w-full scale-x-[-1] bg-[#0A0A0A] object-contain"
+                className="absolute inset-0 h-full w-full scale-x-[-1] bg-[#0F131C] object-contain"
                 muted
                 playsInline
                 autoPlay
@@ -915,33 +915,33 @@ export default function PhotoCardStudio() {
               {capturedImage ? (
                 <Image
                   src={capturedImage}
-                  alt="Card final 16-bit de CCB Tech Day 2026"
+                  alt="Card final 16-bit de Devin Santiago Meetup"
                   fill
                   unoptimized
                   className="object-cover"
                 />
               ) : (
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/80 to-transparent px-4 pb-5 pt-20 text-center">
-                  <span className="mb-2 inline-flex bg-[#FFFFFF] px-3 py-1 text-xs font-black tracking-[0.18em] text-[#0A0A0A]">
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0F131C] via-[#0F131C]/80 to-transparent px-4 pb-5 pt-20 text-center">
+                  <span className="mb-2 inline-flex bg-[#EAF0F9] px-3 py-1 text-xs font-black tracking-[0.18em] text-[#0F131C]">
                     {EVENT_DATE}
                   </span>
-                  <p className="text-xl font-black tracking-[0.02em] text-[#DD0034]">
+                  <p className="text-xl font-black tracking-[0.02em] text-[#9EAEE9]">
                     {EVENT_BRAND}
                   </p>
-                  <p className="text-sm font-black tracking-[0.18em] text-[#FF6B8A]">
+                  <p className="text-sm font-black tracking-[0.18em] text-[#A2D1CE]">
                     {EVENT_LOCATION}
                   </p>
                 </div>
               )}
               {isGenerating && (
-                <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[#0A0A0A]/72 px-8 text-center backdrop-blur-[2px]">
+                <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[#0F131C]/72 px-8 text-center backdrop-blur-[2px]">
                   <div className="flex items-center gap-3">
                     {Array.from({ length: 4 }).map((_, index) => (
                       <span
                         key={index}
                         className={`h-3.5 w-3.5 rounded-full transition-colors duration-200 ${
                           loaderStep === index
-                            ? "bg-[#DD0034]"
+                            ? "bg-[#9EAEE9]"
                             : (loaderStep + index) % 2 === 0
                               ? "bg-white"
                               : "bg-zinc-600"
@@ -949,7 +949,7 @@ export default function PhotoCardStudio() {
                       />
                     ))}
                   </div>
-                  <p className="text-xs font-black uppercase tracking-[0.22em] text-[#DD0034]">
+                  <p className="text-xs font-black uppercase tracking-[0.22em] text-[#9EAEE9]">
                     Generando retrato 16-bit
                   </p>
                 </div>
@@ -968,33 +968,33 @@ export default function PhotoCardStudio() {
           href="https://erasmoh.dev"
           target="_blank"
           rel="noreferrer"
-          className="font-black text-[#DD0034] underline decoration-[#DD0034]/40 underline-offset-4 transition hover:text-[#FF6B8A]"
+          className="font-black text-[#9EAEE9] underline decoration-[#9EAEE9]/40 underline-offset-4 transition hover:text-[#A2D1CE]"
         >
           @ErasmoHernandez
         </a>
-        , con amor para CCB Tech Day 2026 ·{" "}
+        , con amor para Devin Santiago Meetup ·{" "}
         <a
           href="https://erasmoh.dev"
           target="_blank"
           rel="noreferrer"
-          className="font-black text-white underline decoration-white/30 underline-offset-4 transition hover:text-[#FFFFFF]"
+          className="font-black text-white underline decoration-white/30 underline-offset-4 transition hover:text-[#EAF0F9]"
         >
           erasmoh.dev
         </a>
       </footer>
       {isShareDialogOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0A0A0A]/75 px-5 backdrop-blur-sm">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0F131C]/75 px-5 backdrop-blur-sm">
           <div
             role="dialog"
             aria-modal="true"
             aria-labelledby="share-wall-title"
-            className="w-full max-w-md rounded-[2rem] border border-[#DD0034]/50 bg-[#1A0A10] p-6 text-white shadow-2xl"
+            className="w-full max-w-md rounded-[2rem] border border-[#9EAEE9]/50 bg-[#1A0A10] p-6 text-white shadow-2xl"
           >
             <div className="space-y-4">
-              <div className="inline-flex rounded-full bg-[#FFFFFF] px-3 py-1 font-mono text-[10px] font-black uppercase tracking-[0.18em] text-[#0A0A0A]">
+              <div className="inline-flex rounded-full bg-[#EAF0F9] px-3 py-1 font-mono text-[10px] font-black uppercase tracking-[0.18em] text-[#0F131C]">
                 Confirmación
               </div>
-              <h2 id="share-wall-title" className="text-2xl font-black leading-tight text-[#DD0034]">
+              <h2 id="share-wall-title" className="text-2xl font-black leading-tight text-[#9EAEE9]">
                 Enviar al muro
               </h2>
               <p className="text-sm leading-6 text-zinc-200">
@@ -1015,7 +1015,7 @@ export default function PhotoCardStudio() {
                 type="button"
                 onClick={shareToWall}
                 disabled={isSharing}
-                className="rounded-xl bg-[#DD0034] px-4 py-3 text-xs font-black uppercase tracking-[0.14em] text-[#0A0A0A] transition hover:bg-[#FF6B8A] disabled:cursor-not-allowed disabled:opacity-60"
+                className="rounded-xl bg-[#9EAEE9] px-4 py-3 text-xs font-black uppercase tracking-[0.14em] text-[#0F131C] transition hover:bg-[#A2D1CE] disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {isSharing ? "Enviando..." : "Sí, enviar"}
               </button>
