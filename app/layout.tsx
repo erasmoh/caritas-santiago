@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CCB Tech Day 2026 Card",
-  description: "Captura una foto y conviértela en una card 16-bit de CCB Tech Day 2026.",
+  title: "Devin Santiago Meetup Card",
+  description: "Captura una foto y conviértela en una card 16-bit de Devin Santiago Meetup.",
 };
 
 export default function RootLayout({

@@ -1,4 +1,4 @@
-# Contribuir a Caritas CCB Tech Day 2026
+# Contribuir a Caritas Devin Santiago Meetup
 
 ¡Gracias por querer aportar! Este es un proyecto comunitario, así que cualquier ayuda — desde un typo en el README hasta una feature nueva — es bienvenida.
 

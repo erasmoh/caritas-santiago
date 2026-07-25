@@ -1,4 +1,4 @@
-# Caritas CCB Tech Day 2026
+# Caritas Devin Santiago Meetup
 
 Webapp Next.js 16 + React 19 + Tailwind 4 + Supabase (opcional) + IA (opcional). Ver `README.md` para detalles.
 

@@ -7,9 +7,9 @@ const DEFAULT_GATEWAY_MODEL = "google/gemini-3-pro-image";
 const DEFAULT_OPENAI_MODEL = "gpt-image-1";
 const MAX_IMAGE_LENGTH = 10 * 1024 * 1024;
 const AI_GENERATION_COOLDOWN_MS = 60_000;
-const DEFAULT_EVENT_UNLOCK_AT = "2026-07-23T00:00:00-05:00";
+const DEFAULT_EVENT_UNLOCK_AT = "2026-07-25T00:00:00-04:00";
 const EVENT_UNLOCK_AT = process.env.NEXT_PUBLIC_EVENT_UNLOCK_AT ?? DEFAULT_EVENT_UNLOCK_AT;
-const DEV_UNLOCK_COOKIE = "ccb_dev_unlock";
+const DEV_UNLOCK_COOKIE = "santiago_dev_unlock";
 const generationCooldowns = new Map<string, number>();
 
 const prompt = `
@@ -17,7 +17,7 @@ Transform the provided selfie into a premium 16-bit pixel portrait for a vertica
 Preserve the person's likeness, face shape, hair, expression, pose, skin tone relationships, and main identifying features.
 The output must look like intentionally hand-crafted 16-bit pixel art, not a filtered photograph.
 Use chunky pixel shapes, crisp stair-stepped edges, simplified facial features, graphic clusters of light and shadow, and controlled dithering.
-Use a constrained CCB Tech Day palette: ink #0A0A0A, red #DD0034, crimson #FF1A52, rose #FF6B8A, white, warm gray, and dark gray.
+Use a constrained Devin-inspired palette: ink #0F131C, periwinkle #9EAEE9, coral #FA5050, mint #A2D1CE, lavender #EAF0F9, white, warm gray, and dark gray.
 Make it a centered bust portrait with a clean simple background, strong silhouette, enough headroom, visible shoulders, and empty lower space for an event overlay.
 Do not add text, logos, dates, captions, labels, borders, or extra people.
 Avoid photorealism, smooth gradients, painterly brush strokes, anime style, 3D render, and realistic camera blur.
@@ -241,7 +241,7 @@ export async function POST(request: Request) {
   if (!isEventGateOpen(request)) {
     return jsonResponse(
       {
-        error: "La generación estará disponible el 23 de Julio.",
+        error: "La generación estará disponible el 25 de Julio.",
       },
       { status: 403 },
     );
